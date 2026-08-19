@@ -1,0 +1,48 @@
+{
+  "experiment_name": "extended_validation_seed42",
+  "config": {
+    "random_state": 42,
+    "batch_size": 64,
+    "max_epochs": 300,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 30,
+    "min_delta": 1e-06,
+    "mlp_hidden_dims": [
+      128,
+      32
+    ],
+    "fp_encoder_dims": [
+      64,
+      16
+    ],
+    "kan_hidden_dims": [
+      8,
+      3
+    ],
+    "kan_grid_size": 5,
+    "kan_spline_order": 3,
+    "xgb_n_estimators": 300,
+    "xgb_max_depth": 4,
+    "xgb_learning_rate": 0.05,
+    "xgb_subsample": 0.8,
+    "xgb_colsample_bytree": 0.8,
+    "xgb_n_jobs": 1,
+    "run_repeated_experiments": false,
+    "repeated_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "random_forest_estimators": 300,
+    "parameter_matched_mlp_dims": [
+      65
+    ],
+    "cv_folds": 5,
+    "inner_validation_fraction": 0.15,
+    "structure_similarity_threshold": 0.7
+  },
+  "cv_scope": "fixed train + validation only (472 rows); holdout labels excluded",
+  "structure_scope": "all 556 labeled rows; clustering uses fingerprints only, never targets",
+  "shap_generated": false
+}

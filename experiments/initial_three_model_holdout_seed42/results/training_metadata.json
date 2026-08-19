@@ -1,0 +1,30 @@
+{
+  "XGBoost": {
+    "training_time_sec": 0.05818025000189664,
+    "peak_vram_gb": null,
+    "best_epoch": 66,
+    "best_validation_loss": 0.7085295654637432,
+    "num_parameters": null,
+    "device_name": "CPU"
+  },
+  "MLP": {
+    "history": null,
+    "training_time_sec": 0.29351137499907054,
+    "peak_vram_gb": null,
+    "best_epoch": 51,
+    "best_validation_loss": 0.5578548312187195,
+    "epochs_ran": 81,
+    "device_name": "CPU (CUDA unavailable)",
+    "num_parameters": 136513
+  },
+  "Hybrid MLP-KAN": {
+    "history": null,
+    "training_time_sec": 1.2004142500009038,
+    "peak_vram_gb": null,
+    "best_epoch": 168,
+    "best_validation_loss": 0.4968567490577698,
+    "epochs_ran": 198,
+    "device_name": "CPU (CUDA unavailable)",
+    "num_parameters": 67620
+  }
+}

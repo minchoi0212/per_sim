@@ -1,0 +1,16 @@
+{
+  "best_holdout_rmse_model": "Random Forest",
+  "best_holdout_r2_model": "Random Forest",
+  "hybrid_vs_mlp_rmse_reduction_percent": 11.473211463434222,
+  "hybrid_vs_mlp_mae_reduction_percent": 14.562135253196672,
+  "hybrid_vs_mlp_r2_change": 0.11067910073387544,
+  "hybrid_vs_xgboost_rmse_difference_percent": 2.047641294241933,
+  "hybrid_parameter_reduction_vs_mlp_percent": 50.46625596097075,
+  "hybrid_vs_parameter_matched_rmse_reduction_percent": 19.64294426151301,
+  "cv_best_mean_rmse_model": "Random Forest",
+  "cv_largest_rmse_std_model": "Random Forest",
+  "high_dielectric_threshold": 4.5425,
+  "hybrid_high_region_mae": 0.7737520904761904,
+  "hybrid_lower_region_mae": 0.39384439841269847,
+  "hybrid_high_to_lower_mae_ratio": 1.964613673812868
+}
