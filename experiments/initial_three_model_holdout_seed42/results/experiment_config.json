@@ -1,0 +1,81 @@
+{
+  "config": {
+    "random_state": 42,
+    "batch_size": 64,
+    "max_epochs": 300,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 30,
+    "min_delta": 1e-06,
+    "mlp_hidden_dims": [
+      128,
+      32
+    ],
+    "fp_encoder_dims": [
+      64,
+      16
+    ],
+    "kan_hidden_dims": [
+      8,
+      3
+    ],
+    "kan_grid_size": 5,
+    "kan_spline_order": 3,
+    "xgb_n_estimators": 300,
+    "xgb_max_depth": 4,
+    "xgb_learning_rate": 0.05,
+    "xgb_subsample": 0.8,
+    "xgb_colsample_bytree": 0.8,
+    "xgb_n_jobs": 1,
+    "run_repeated_experiments": false,
+    "repeated_seeds": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "split_rows": {
+    "train": 389,
+    "validation": 83,
+    "test": 84
+  },
+  "feature_definition": {
+    "descriptors": [
+      "MolWt",
+      "TPSA",
+      "LogP",
+      "NumHDonors",
+      "NumHAcceptors",
+      "NumRotatableBonds",
+      "RingCount",
+      "HeavyAtomCount",
+      "FractionCSP3"
+    ],
+    "continuous_features_used": [
+      "MolWt",
+      "TPSA",
+      "LogP",
+      "NumHDonors",
+      "NumHAcceptors",
+      "NumRotatableBonds",
+      "RingCount",
+      "HeavyAtomCount",
+      "FractionCSP3"
+    ],
+    "morgan_radius": 2,
+    "morgan_bits": 1024,
+    "all_model_input_features": 1033
+  },
+  "fixed_split_hashes": {
+    "train.parquet": "554de9ef43409f8ccfcc97647522c1b2ff7b127ddf7016b106e5b9629be85475",
+    "validation.parquet": "622ca046dddd83b61413e359edada1f8c297b7df91c98ef8f6b488a3103826fc",
+    "test_features.parquet": "918da2a50153c80a0033d60ec8c8ac273c0c832dda3ea1cfffc7b7d2e1f26bb3",
+    "split_manifest.csv": "4ced64584c8fd65bf335a8325d6b592eb531aa9c6a325f4af4edbe897b84d820"
+  },
+  "software": {
+    "python": "3.10.20",
+    "torch": "2.13.0",
+    "xgboost": "3.2.0",
+    "efficient_kan": "0.1.0 @ commit 7b6ce1c87f18c8bc90c208f6b494042344216b11"
+  }
+}

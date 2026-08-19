@@ -1,0 +1,29 @@
+{
+  "total_rows": 556,
+  "unique_record_ids": 556,
+  "duplicate_record_id_rows": 0,
+  "unique_polymer_ids": 556,
+  "polymer_id_duplicate_rows": 0,
+  "unique_canonical_structures": 554,
+  "canonical_structure_duplicate_rows": 4,
+  "canonical_structures_with_multiple_rows": 2,
+  "unique_polymer_groups": 554,
+  "polymer_group_duplicate_rows": 4,
+  "possible_duplicate_flag_rows": 0,
+  "fixed_split_exact_structure_overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "fixed_split_polymer_group_overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "observed_frequency_rows": 0,
+  "observed_temperature_rows": 0,
+  "test_target_columns_present_in_feature_file": [],
+  "preprocessing_scope": "Every scaler/imputer is fit inside the applicable training partition; CV neural/XGBoost preprocessing is fit on inner-train only.",
+  "feature_selection_using_target": false,
+  "rows_deleted_as_duplicates_or_outliers": 0
+}

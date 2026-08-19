@@ -1,0 +1,6 @@
+model,training_time_sec,peak_vram_gb,best_epoch,num_parameters
+Ridge,0.0016239999968092889,,,
+Random Forest,1.1149465420021443,,,
+XGBoost,0.0581802500018966,,66.0,
+MLP,0.2935113749990705,,51.0,136513.0
+Hybrid MLP-KAN,1.2004142500009038,,168.0,67620.0

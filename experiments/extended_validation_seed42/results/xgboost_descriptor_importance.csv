@@ -1,0 +1,10 @@
+feature,gain_importance,feature_group
+FractionCSP3,0.0402134,RDKit descriptor
+NumHDonors,0.011133302,RDKit descriptor
+NumHAcceptors,0.008782245,RDKit descriptor
+LogP,0.0064563327,RDKit descriptor
+HeavyAtomCount,0.005940828,RDKit descriptor
+NumRotatableBonds,0.0029924964,RDKit descriptor
+MolWt,0.0029835869,RDKit descriptor
+RingCount,0.002562363,RDKit descriptor
+TPSA,0.0024222299,RDKit descriptor

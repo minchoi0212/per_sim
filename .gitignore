@@ -1,0 +1,34 @@
+# Python and notebook runtime files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.matplotlib/
+.ipynb_checkpoints/
+
+# Locally acquired or derived datasets. Some upstream repositories do not
+# state redistribution terms, so row-level data is never committed publicly.
+data/raw/*
+!data/raw/README.md
+data/manual/*
+!data/manual/README.md
+data/interim/
+data/processed/*
+!data/processed/feature_groups.yaml
+data/splits/
+data/holdout_answers/
+
+# Locally trained artifacts and row-level predictions
+/models/
+/results/
+/archives/
+experiments/**/models/
+experiments/**/results/*predictions*.csv
+experiments/**/results/error_analysis.csv
+experiments/**/results/duplicate_structure_report.csv
+experiments/**/splits/*manifest.csv
+
+# Miscellaneous local work
+/work/
+*.log
+.DS_Store
